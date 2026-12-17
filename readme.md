@@ -1,8 +1,10 @@
 # Santa-clocked-in
 This christmas, I'd like to clock-in to my new project on displays & touchscreens, while I learn I might as well build my own animation.  
-Pixelaroma for my custom pixel art(yes i can sketch)+ platform io+(ESP32-S3-Touch-LCB-B3)[https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3B], board isn't intentional choice but my only option for this project.
+ Pixelaroma for my custom pixel art(yes I can sketch, with pixels, it makes it easier and adds a fun touch)+ platform io+[ESP32-S3-Touch-LCD-4.3B](https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3B), board isn't intentional choice but my only option for this project.
 
-**Doesn't run on battery, you'd need to connect to usb c
+**Needs USB-C power (a charger or power bank)**
+
+![The Christmas scene running on the display](docs/demo.gif)
 
 <details>
 
