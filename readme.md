@@ -1,4 +1,12 @@
-## How to extend?
+# Santa-clocked-in
+This christmas, I'd like to clock-in to my new project on displays & touchscreens, while I learn I might as well build my own animation.  
+Pixelaroma for my custom pixel art(yes i can sketch)+ platform io+(ESP32-S3-Touch-LCB-B3)[https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3B], board isn't intentional choice but my only option for this project.
+
+**Doesn't run on battery, you'd need to connect to usb c
+
+<details>
+
+<summary>How to extend?</summary>
 
 Use Pixelorama, the board needs PNGs.  
 Layers: each layer has one single thing painted on it, and it is see through everywhere else:  
@@ -21,3 +29,4 @@ To change something that's already there, open its PNG, paint, export over the s
 3. Add it to the `SPRITES` list in the converter: `"cat":"cat_sheet_4frames"`,
 4. Add one line in scenereader in `src/scene.cpp`: drawSprite(canvas, cat_sprite, tick / 4 % 4); The first 4 is the speed (higher is slower), and the last 4 is the number of frames.
 5. convert and upload as before.
+</details>
