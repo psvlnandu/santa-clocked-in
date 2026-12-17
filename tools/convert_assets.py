@@ -16,7 +16,7 @@ W, H = 200, 120
 KEY = 0xF81F  # magenta = transparent
 
 LAYERS = ["01_wall", "02_window_outside", "03_window_frame", "04_tree",
-          "05_girl_body", "06_desk_laptop_mug"]
+          "05_girl_body", "06_desk_laptop_mug", "cactus_0002"]
 SPRITES = {"head": "07_girl_head_sheet_4frames",
            "hands": "08_girl_hands_sheet_4frames",
            "steam": "09_steam_sheet_4frames",
